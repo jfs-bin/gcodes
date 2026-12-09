@@ -1,0 +1,62 @@
+﻿Relatório de Precificação — 1209-1422-baby-axolotl-pt+vd_plate(01)_PLA_0.2_10h32m19s.gcode
+Gerado em;09/12/2026 15:55
+
+DADOS DO ARQUIVO
+Fatiador;AnycubicSlicerNext 2.0.0.7 on 2026-12-09 at 14:20:12
+Data do fatiamento;2026-12-09 14:20:12
+Camadas;89
+Altura máxima (mm);17,8
+Temperatura bico (°C);220
+Temperatura mesa (°C);60
+Movimentos;1898443
+Trocas de cor;84
+Estimativa do slicer;10h 32m 19s
+Modelo calibrado (previsto);12h 41m 38s
+Rotinas detectadas;Nivelamento (G9111) (45 s) • Compensação de ressonância (30 s) • Calibração de fluxo (120 s);3m 15s
+
+FILAMENTOS
+Cor;Material;Extrusão (m);Extrusão (g);Purga (m);Purga (g);Total (g);Preço (R$/kg);Custo (R$)
+preto (T0);PLA;27,63;82,4;2,32;6,9;89,3;110,00;9,83
+verde (T1);PLA;4,18;12,5;5,65;16,9;29,3;110,00;3,23
+preto (T2);PLA;0,00;0,0;0,00;0,0;0,0;110,00;9,83
+Total;;31,81;94,9;7,97;23,8;118,7;;13,05
+
+TROCAS DE COR (ACE 2 PRO)
+Par;Quantidade;Purga média (mm);Purga total (m);Macro média (s)
+preto -> verde;42;134,5;5,65;55
+verde -> preto;42;55,4;2,32;36
+
+CUSTOS
+Item;Detalhe;Valor (R$)
+Filamento;118.7 g de PLA × R$ 110,00/kg (impressão + purga das trocas);13,05
+Energia elétrica;(1450 W + 1 × 330 W) × 12,69 h × R$ 1,10/kWh;24,85
+Depreciação;R$ 3.629,00 + 1 × R$ 2.899,00 (ACE 2 Pro) ÷ 3000 h × 12,69 h;27,62
+Manutenção;R$ 3,00/h × 12,69 h;38,08
+Trocas de cor;84 trocas × R$ 0,10;8,40
+Mão de obra;5 + 5 min × R$ 25,00/h;4,17
+Subtotal;;116,18
+Margem (50%);;58,09
+Preço sugerido;base de tempo: calibrado;174,27
+Horas cobradas;12h 41m 38s;12,69
+Custo/hora efetivo (R$/h);;13,73
+
+PARÂMETROS
+Energia (kWh comum);(impressora 1.450 W + 1 × 330 W) × R$ 1,10/kWh
+Impressora (R$);3.629,00
+ACE 2 Pro;1 unidade(s) × R$ 2.899,00 — capacidade 7 cores (3 suportes + 1×4)
+Vida útil (h);3.000
+Manutenção (R$/h);3,00
+Mão de obra;25,00
+PREÇOS POR MATERIAL
+ABS;110,00
+ASA;130,00
+Outro;100,00
+PA;220,00
+PC;200,00
+PETG;120,00
+PETG-CF;160,00
+PLA;110,00
+PLA+;120,00
+PLA-CF;140,00
+PVA;250,00
+TPU;150,00
